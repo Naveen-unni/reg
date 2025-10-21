@@ -1,0 +1,4 @@
+com\eventreg\Main.class
+com\eventreg\model\Event.class
+com\eventreg\db\DatabaseManager.class
+com\eventreg\model\Registration.class
