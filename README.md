@@ -1,2 +1,3 @@
-mvn clean compile exec:java -Dexec.mainClass="com.eventreg.Main"
+mvn clean compile exec:java
+
 
